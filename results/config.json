@@ -1,0 +1,43 @@
+{
+  "runs": [
+    [
+      "x4_baseline",
+      4,
+      0,
+      100
+    ],
+    [
+      "x2",
+      2,
+      0,
+      100
+    ],
+    [
+      "x3",
+      3,
+      0,
+      100
+    ],
+    [
+      "x4_pretrained",
+      4,
+      8,
+      100
+    ]
+  ],
+  "batch_size": 16,
+  "hr_patch": 96,
+  "seed": 7,
+  "learning_rate": 0.0001,
+  "adversarial_weight": 0.001,
+  "vgg_feature": "relu3_4",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "torch_version": "2.8.0+cu128",
+  "crop_border": "scale",
+  "metric": "BT.601 Y; PSNR 255; Gaussian SSIM 11x11",
+  "set5_panel_order": [
+    "bicubic",
+    "SRGAN",
+    "ground truth"
+  ]
+}

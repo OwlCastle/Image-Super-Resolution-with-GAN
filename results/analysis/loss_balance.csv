@@ -1,0 +1,5 @@
+run,d_loss_last10,adversarial_last10,content_last10,weighted_adv_share_percent
+x4_baseline,0.0076,17.05,6.579,0.258
+x4_pretrained,0.0105,16.75,6.561,0.255
+x2,0.0471,10.75,3.071,0.349
+x3,0.0245,17.2,5.9,0.291

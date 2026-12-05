@@ -1,0 +1,9 @@
+# Tested with torch 2.8.0+cu128 on an RTX 4090 (see results/config.json)
+torch
+torchvision
+numpy
+opencv-python-headless
+scikit-image
+# used only by analysis.py
+matplotlib
+Pillow
